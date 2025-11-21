@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us - Godson Infratech</title>
+        <link
+      rel="shortcut icon"
+      href="./Assets/Images/favicon.png"
+      type="image/png"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@200;300;400;500;600;700&family=Montserrat:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Modern Header -->
+    <header id="header">
+      <nav>
+        <a href="index.html"
+          ><img src="./Assets/Images/Horizontal.png" class="logo"
+        /></a>
+        <ul class="nav-links">
+          <li><a href="index.html" >Home</a></li>
+          <li><a href="aboutus.html" class="active">About Us</a></li>
+          <li class="dropdown">
+            <a class="dropdown-toggle">
+              Projects <span>▾</span>
+            </a>
+            <div class="dropdown-menu">
+              <a href="residential_projects.html">Residential</a>
+              <a href="commercial_projects.html">Commercial</a>
+            </div>
+          </li>
+          <li><a href="legal.html">Legal</a></li>
+          <li><a href="gallery_page.html">Gallery</a></li>
+          <li><a href="plot-availability-page.html">Plot Availability</a></li>
+          <li><a href="contact-page.html">Contact</a></li>
+        </ul>
+        <div class="header-right">
+          <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+            ☰
+          </button>
+          <button class="enquire-btn">Enquire Now</button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Mobile Navigation -->
+ <div class="mobile-nav" id="mobileNav">
+      <ul>
+        <li>
+          <a href="index.html"  onclick="closeMobileMenu()"
+            >Home</a
+          >
+        </li>
+        <li><a href="aboutus.html" class="active" onclick="closeMobileMenu()">About Us</a></li>
+        <li>
+          <button
+            class="mobile-dropdown-toggle"
+            onclick="toggleMobileDropdown(event)"
+          >
+            Projects <span>▾</span>
+          </button>
+          <div class="mobile-dropdown-menu">
+            <a href="residential_projects.html" onclick="closeMobileMenu()">Residential</a>
+            <a href="commercial_projects.html" onclick="closeMobileMenu()">Commercial</a>
+          </div>
+        </li>
+        <li><a href="legal.html" onclick="closeMobileMenu()">Legal</a></li>
+        <li>
+          <a href="gallery_page.html" onclick="closeMobileMenu()">Gallery</a>
+        </li>
+        <li>
+          <a href="plot-availability-page.html" onclick="closeMobileMenu()"
+            >Plot Availability</a
+          >
+        </li>
+        <li>
+          <a href="contact-page.html" onclick="closeMobileMenu()">Contact</a>
+        </li>
+      </ul>
+    </div>
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div>
+        <h1>About Us</h1>
+        <p>
+          Your Trusted Real Estate Partner Building Dreams, Communities, and
+          Tomorrow's Skyline
+        </p>
+      </div>
+    </section>
+
+    <!-- Company Overview -->
+    <section class="company-overview container">
+      <!-- <h2 class="section-title">Company Overview</h2>
+      <p class="section-subtitle">
+        Excellence in real estate development with a commitment to quality and
+        innovation
+      </p> -->
+
+      <div class="overview-content">
+        <div class="overview-text">
+          <h3>Who We Are</h3>
+          <p>
+            At Godson Infratech, we don’t just build properties—we build dreams, communities, and a better future. Our journey began in Nautanwa, Maharajganj district, with a vision to transform the real estate landscape. Today, we have expanded our footprint to Gorakhpur, driven by our unwavering commitment to quality and customer satisfaction. From well-planned societies and modern row houses to commercial spaces that fuel businesses, we cater to the growing demands of urban development. Whether it's a perfect home for your family or a prime commercial property, we ensure every project meets the highest standards of planning, construction, and legal transparency. At the heart of Godson Infratech lies our core philosophy—Trust, Transparency, and Commitment. These values guide us in delivering projects that are not just aesthetically appealing but also legally secure, structurally sound, and investment-friendly. We understand that real estate is not just about properties—it’s about lifestyles, aspirations, and future generations. That’s why we are dedicated to customer satisfaction, timely delivery, and innovative infrastructure solutions.
+          </p>
+
+          <p>
+       Join us in our journey to shape the skyline of tomorrow, one milestone at a time. Godson Infratech—Your trusted real estate partner!
+          </p>
+
+          <div class="overview-stats">
+            <div class="stat-item">
+              <div class="stat-number">4+</div>
+              <div class="stat-label">Projects Completed</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">100%</div>
+              <div class="stat-label">Customer Satisfaction</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">10+</div>
+              <div class="stat-label">Years Experience</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- <div class="overview-image"></div> -->
+      </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="mission-vision">
+      <h2 class="section-title">Mission & Vision</h2>
+      <p class="section-subtitle">Driven by purpose, guided by values</p>
+
+      <div class="mv-grid">
+        <div class="mv-card">
+          <div class="mv-icon"><i class="fa-solid fa-bullseye"></i></div>
+          <h3>Our Mission</h3>
+          <p>
+            At Godson Infratech, our mission is to redefine real estate by
+            providing exceptional service, innovative solutions, and a seamless
+            experience for buyers, sellers, and investors. We are committed to
+            creating lasting relationships built on trust, integrity, and
+            professionalism. Whether helping families find their dream home or
+            guiding investors to profitable opportunities, we strive to exceed
+            expectations with market expertise and personalized service. Our
+            goal is to make every real estate journey smooth, rewarding, and
+            stress-free.
+          </p>
+        </div>
+
+        <div class="mv-card">
+          <div class="mv-icon"><i class="fa-solid fa-eye"></i></div>
+          <h3>Our Vision</h3>
+          <p>
+            At Godson Infratech, our vision is to redefine real estate by
+            creating exceptional living and investment opportunities. We strive
+            to build lasting relationships through trust, innovation, and
+            excellence. Our goal is to transform communities with sustainable,
+            high-quality developments that enhance lifestyles and generate
+            long-term value. Driven by integrity and a customer-first approach,
+            we envision a future where everyone finds their perfect space to
+            live, work, and grow.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Goals -->
+    <section class="our-goals container">
+      <h2 class="section-title">Our Goals</h2>
+      <p class="section-subtitle">
+        Strategic objectives that drive our success
+      </p>
+
+      <!-- <div class="goals-grid"> -->
+        <div class="goal-card">
+          <!-- <div class="goal-icon">🏆</div>
+          <h3>Quality Excellence</h3> -->
+          <p>
+            At Godson Infratech Pvt. Ltd, our goal is to redefine the real estate landscape by creating exceptional living and investment opportunities. We are committed to developing high-quality residential and commercial spaces that blend innovation, sustainability, and modern infrastructure. Our vision extends beyond just building homes—we aim to shape thriving communities where people can live, work, and grow. By ensuring transparency, trust, and customer satisfaction at every step, we strive to provide value-driven real estate solutions that cater to diverse needs. With an unwavering focus on excellence, Our mission is to be a trusted name in real estate, offering premium plots, well-constructed homes, and strategic investment opportunities that stand the test of time. Driven by integrity and innovation, we are building the future—one project at a time.
+          </p>
+        </div>
+
+    </section>
+
+    <!-- Awards -->
+    <!-- <section class="awards">
+      <h2 class="section-title">Awards & Recognition</h2>
+      <p class="section-subtitle">
+        Celebrated for excellence and innovation in real estate
+      </p>
+
+      <div class="awards-grid">
+        <div class="award-card">
+          <div class="award-icon">🏅</div>
+          <div class="award-year">2024</div>
+          <div class="award-title">Best Residential Developer</div>
+        </div>
+
+        <div class="award-card">
+          <div class="award-icon">⭐</div>
+          <div class="award-year">2023</div>
+          <div class="award-title">Green Building Excellence</div>
+        </div>
+
+        <div class="award-card">
+          <div class="award-icon">🎖️</div>
+          <div class="award-year">2023</div>
+          <div class="award-title">Customer Choice Award</div>
+        </div>
+
+        <div class="award-card">
+          <div class="award-icon">🏆</div>
+          <div class="award-year">2022</div>
+          <div class="award-title">Innovation in Design</div>
+        </div>
+      </div>
+    </section> -->
+
+    <!-- Leadership Team -->
+    <section class="leadership container">
+      <h2 class="section-title">Leadership Team</h2>
+      <p class="section-subtitle">Meet the visionaries behind our success</p>
+
+      <div class="team-grid">
+        <div class="team-member">
+          <div
+            class="member-image"
+            style="
+              background-image: url(./Assets/Images/Leaders/Vijay\ Pratap\ Srivastava.webp);
+            "
+          ></div>
+          <div class="member-info">
+            <h3>Vijay Pratap Srivastava</h3>
+            <div class="member-role">MD & Chairman</div>
+            <p class="member-bio">
+              With over 20 years in real estate, Rajesh leads our vision with
+              passion and strategic insight.
+            </p>
+          </div>
+        </div>
+
+        <div class="team-member">
+          <div
+            class="member-image"
+            style="
+              background-image: url(./Assets/Images/Leaders/Uday\ Pratap\ Srivastava.webp);
+            "
+          ></div>
+          <div class="member-info">
+            <h3>Uday Pratap Srivastava</h3>
+            <div class="member-role">Director</div>
+              <p class="member-bio">
+              With over 15 years in real estate, Rajesh leads our vision with
+              passion and strategic insight.
+            </p>
+          </div>
+        </div>
+
+        <div class="team-member">
+          <div
+            class="member-image"
+            style="
+              background-image: url(./Assets/Images/Leaders/Abhay\ Raj\ Srivastava.webp);
+            "
+          ></div>
+          <div class="member-info">
+            <h3>Abhay Raj Srivastava</h3>
+            <div class="member-role">Director</div>
+              <p class="member-bio">
+              With over 8 years in real estate, Rajesh leads our vision with
+              passion and strategic insight.
+            </p>
+          </div>
+        </div>
+                <div class="team-member">
+          <div
+            class="member-image"
+            style="
+              background-image: url(./Assets/Images/Leaders/Md.\ Suhail.webp);
+            "
+          ></div>
+          <div class="member-info">
+            <h3>Mohammed <br/>Suhail</h3>
+            <div class="member-role"> Operation Head</div>
+              <p class="member-bio">
+              With over 5 years in real estate, Rajesh leads our vision with
+              passion and strategic insight.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- Footer -->
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section">
+         <img src="./Assets/Images/Godson-Logo.png" class="footer-logo" />
+          <p>Godson Group of Companies</p>
+          <div class="social-icons" >
+            <div class="social-icon">
+              <div class="social-item">
+<a href="https://www.facebook.com/people/Godson-Infratech/61573451909652/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+              </div>
+              
+            </div>
+   
+            <div class="social-icon">
+              <div class="social-item">
+   <a href="https://www.instagram.com/godson_infratech/?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw%3D%3D#" target="_blank">  <i class="fa-brands fa-instagram"></i></a>
+            
+              </div>
+           
+            </div>
+            <div class="social-icon">
+              <div class="social-item">
+          <a href="https://www.youtube.com/@godsoninfratech" target="_blank"><i class="fa-brands fa-youtube"></i></i></a>
+              </div>
+    
+              </div>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+             <a href="aboutus.html">About Us</a>
+               <a href="legal.html">Legal</a>
+          <a href="gallery_page.html">Gallery</a>
+          <a href="contact-page.html">Contact</a>
+        </div>
+        <div class="footer-section">
+          <h3>Our Projects</h3>
+           <a href="residential_projects.html">Residential</a>
+             <a href="commercial_projects.html">Commercial</a>
+        </div>
+        <div class="footer-section">
+          <h3>Contact Info</h3>
+        <p>Godson Infratech Pvt. Ltd. <br/>Rapti Nagar, Phase-4,<br/> Near Sanvi Hospital, Gorakhpur, <br/>Uttar Pradesh - 273013</p>
+          <p>+91 8400823560, +91 9451738796 </p>
+          <p>✉️ infratech.godson@gmail.com</p>
+          <p>🕒 Mon-Sat: 10:00 AM - 7:00 PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          &copy; 2025 <a href="https://www.manakanalytics.com/" target="_blank">Manak Analytics & Development.</a> All rights reserved
+        </p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="about.js"></script>
+  </body>
+</html>

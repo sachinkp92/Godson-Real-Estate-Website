@@ -1,0 +1,1423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Residential Projects - Godson Infratech</title>
+        <link
+      rel="shortcut icon"
+      href="./Assets/Images/favicon.png"
+      type="image/png"
+    />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@200;300;400;500;600;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="residential_projects.css">
+</head>
+<body>
+    <!-- Modern Header -->
+    <header id="header">
+      <nav>
+        <a href="index.html"
+          ><img src="./Assets/Images/Horizontal.png" class="logo"
+        /></a>
+        <ul class="nav-links">
+          <li><a href="index.html" >Home</a></li>
+          <li><a href="aboutus.html">About Us</a></li>
+          <li class="dropdown">
+            <a class="dropdown-toggle">
+              Projects <span>▾</span>
+            </a>
+            <div class="dropdown-menu">
+              <a href="residential_projects.html" class="active">Residential</a>
+              <a href="commercial_projects.html">Commercial</a>
+            </div>
+          </li>
+          <li><a href="legal.html">Legal</a></li>
+          <li><a href="gallery_page.html">Gallery</a></li>
+          <li><a href="plot-availability-page.html">Plot Availability</a></li>
+          <li><a href="contact-page.html">Contact</a></li>
+        </ul>
+        <div class="header-right">
+          <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+            ☰
+          </button>
+          <button class="enquire-btn">Enquire Now</button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Mobile Navigation -->
+<div class="mobile-nav" id="mobileNav">
+      <ul>
+        <li>
+          <a href="index.html"  onclick="closeMobileMenu()"
+            >Home</a
+          >
+        </li>
+        <li><a href="aboutus.html" onclick="closeMobileMenu()">About Us</a></li>
+        <li>
+          <button
+            class="mobile-dropdown-toggle"
+            onclick="toggleMobileDropdown(event)"
+          >
+            Projects <span>▾</span>
+          </button>
+          <div class="mobile-dropdown-menu">
+            <a href="residential_projects.html" class="active" onclick="closeMobileMenu()"
+              >Residential</a
+            >
+            <a href="commercial_projects.html" onclick="closeMobileMenu()">Commercial</a>
+          </div>
+        </li>
+        <li><a href="legal.html" onclick="closeMobileMenu()">Legal</a></li>
+        <li>
+          <a href="gallery_page.html" onclick="closeMobileMenu()">Gallery</a>
+        </li>
+        <li>
+          <a href="plot-availability-page.html" onclick="closeMobileMenu()"
+            >Plot Availability</a
+          >
+        </li>
+        <li>
+          <a href="contact-page.html" onclick="closeMobileMenu()">Contact</a>
+        </li>
+      </ul>
+    </div>
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div>
+            <h1>Residential Projects</h1>
+            <p>Discover Our Premium Living Spaces</p>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="container">
+        <h2 class="section-title">Select our Residential Project </h2>
+        <p class="section-subtitle">Select a project to explore detailed information and specifications</p>
+
+        <!-- Project Logo Tabs -->
+        <div class="project-tabs">
+            <div class="project-tab active" data-project="1" title="Godson Home City"><img src="./Assets/Images/projects/Godson-Home-City.png"/></div>
+            <div class="project-tab" data-project="2" title="Godson Green City"><img src="./Assets/Images/projects/Godson-Green-City.png"/></div>
+            <div class="project-tab" data-project="3" title="Godson Ratan City"><img src="./Assets/Images/projects/Godson-Ratan-City.png"/></div>
+            <div class="project-tab" data-project="4" title="Godson Grand City"><img src="./Assets/Images/projects/Godson-Grand-City.png"/></div>
+            <div class="project-tab" data-project="5" title="Row Houses"><img src="./Assets/Images/projects/Row-Houses.png"/></div>
+        </div>
+
+        <!-- Project 1: Sunrise Towers -->
+        <div class="project-content active" data-project="1">
+            <!-- Project Header -->
+            <div class="project-header">
+                <h2 class="project-title">Godson Home City</h2>
+                <p class="project-location"><i class="fa-solid fa-location-dot"></i> Nautanwa, Uttar Pradesh</p>
+                <div class="quick-stats">
+                    <div class="stat">
+                        <div class="stat-value">6 Acres</div>
+                        <div class="stat-label">Total Area</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">1100-2500 sq ft</div>
+                        <div class="stat-label">Plot Sizes</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">2BHK</div>
+                        <div class="stat-label">Type</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">25 ft</div>
+                        <div class="stat-label">Interlocking Road</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Highlights -->
+            <div class="highlights-section">
+                <h3 style="font-family: var(--font-heading); font-size: 2rem; text-align: center; margin-bottom: 3rem; letter-spacing: 2px;">Key Highlights</h3>
+                
+                <div class="highlights-grid">
+                    <div class="highlight-card">
+                        <div class="highlight-icon"><i class="fa-solid fa-compass"></i></div>
+                        <h4>Strategic Central Location</h4>
+                        <p>Nestled in the heart of Nautanwa with seamless access to all town areas and major highways, enhancing connectivity and business activities.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon"><i class="fa-solid fa-gear"></i></div>
+                        <h4>Robust Infrastructure</h4>
+                        <p>Well-constructed wide roads, stable power supply via installed poles, and an advanced drainage system for clean surroundings.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon"><i class="fa-solid fa-building-user"></i></div>
+                        <h4>Urban Expansion & Development</h4>
+                        <p>Part of Nautanwa’s major infrastructure plans, with road widening and improved connectivity. Referenced by Hindustan Hindi News.</p>
+                    </div>
+                       <div class="highlight-card">
+                        <div class="highlight-icon"><i class="fa-solid fa-money-bill-trend-up"></i></div>
+                        <h4>Investment Potential</h4>
+                        <p>Positioned in a rapidly developing region with high appreciation potential driven by ongoing urban upgrades and growth projects.</p>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Amenities -->
+            <div class="amenities-section">
+                <h3>Amenities</h3>
+                <div class="amenities-grid">
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-person-swimming"></i></div>
+                        <div class="amenity-name">Swimming Pool</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-dumbbell"></i></div>
+                        <div class="amenity-name">Fitness Center</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-house-user"></i></div>
+                        <div class="amenity-name">Club House</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-car"></i></div>
+                        <div class="amenity-name">Parking</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-table-tennis-paddle-ball"></i></div>
+                        <div class="amenity-name">Game Zone</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-tree"></i></div>
+                        <div class="amenity-name">Garden</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-fingerprint"></i></div>
+                        <div class="amenity-name">24/7 Security</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="amenity-name">Library</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Specifications -->
+               <!-- Specifications -->
+            <div class="specs-section">
+                <h3>Specifications & Finishes</h3>
+                <div class="specs-grid">
+                    <div class="spec-category">
+                        <h4> Construction</h4>
+                        <div class="spec-list">
+                            <div class="spec-item">RCC Frame Structure</div>
+                            <div class="spec-item">Brick & Block Masonry</div>
+                            <div class="spec-item">Concrete Grade M30</div>
+                            <div class="spec-item">Reinforced Steel Quality</div>
+                        </div>
+                    </div>
+                    <div class="spec-category">
+                        <h4> Interior Finishes</h4>
+                        <div class="spec-list">
+                            <div class="spec-item">Premium Vitrified Tiles</div>
+                            <div class="spec-item">Designer Wall Paint</div>
+                            <div class="spec-item">Modular Kitchen</div>
+                            <div class="spec-item">Wooden Flooring Option</div>
+                        </div>
+                    </div>
+                    <div class="spec-category">
+                        <h4> Utilities</h4>
+                        <div class="spec-list">
+                            <div class="spec-item">Copper Wiring</div>
+                            <div class="spec-item">Ceramic Sanitary</div>
+                            <div class="spec-item">CPVC Piping</div>
+                            <div class="spec-item">Premium Fittings</div>
+                        </div>
+                    </div>
+                    <div class="spec-category">
+                        <h4> Sustainability</h4>
+                        <div class="spec-list">
+                            <div class="spec-item">Solar Water Heating</div>
+                            <div class="spec-item">Rainwater Harvesting</div>
+                            <div class="spec-item">Energy Efficient Lights</div>
+                            <div class="spec-item">Green Building Practices</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery -->
+            <!-- <div class="gallery-section">
+                <h3>Project Gallery</h3>
+                <div class="gallery-grid">
+                    <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1486437270563-430f63602d4b?w=500&h=400&fit=crop');"></div>
+                    <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=500&h=400&fit=crop');"></div>
+                    <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&h=400&fit=crop');"></div>
+                    <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1567521464027-f127ff144326?w=500&h=400&fit=crop');"></div>
+                </div>
+            </div> -->
+                <section class="gallery" id="gallery">
+      <h2 class="section-title">Project Gallery</h2>
+      <p class="section-subtitle">
+        Explore our stunning developments through captivating visuals
+      </p>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <div
+            class="gallery-item-bg"
+            style="
+              background-image: url('./Assets/Images/Properties/property.png');
+            "
+          ></div>
+        </div>
+        <div class="gallery-item">
+          <div
+            class="gallery-item-bg"
+            style="
+              background-image: url('./Assets/Images/Properties/1.png');
+            "
+          ></div>
+        </div>
+        <div class="gallery-item">
+          <div
+            class="gallery-item-bg"
+            style="
+              background-image: url('./Assets/Images/Properties/2.png');
+            "
+          ></div>
+        </div>
+        <div class="gallery-item">
+          <div
+            class="gallery-item-bg"
+            style="
+              background-image: url('./Assets/Images/Properties/p1.jpg');
+            "
+          ></div>
+        </div>
+      </div>
+    </section>
+
+            <!-- Map -->
+            <div class="map-section">
+                <h3>Location & Nearby Places</h3>
+                <div class="map-container">
+                    <div class="map-frame">
+                        <!-- <div class="map-placeholder">
+                            <span><i class="fa-solid fa-location-dot"></i> Interactive Map Location</span>
+                        </div> -->
+                              <div
+                style="
+                  position: relative;
+                  width: 100%;
+                  padding-bottom: 56.25%;
+                  height: 0;
+                  overflow: hidden;
+                "
+              >
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3557.38347258946!2d81.00953257535731!3d26.86084097667852!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399be2a318ef5c5f%3A0xbb9dc32d8a3a6c16!2sGomti%20Nagar%2C%20Lucknow%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1731650000000"
+                  style="
+                    border: 0;
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                  "
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                >
+                </iframe>
+              </div>
+                    </div>
+       <div class="nearby-places">
+                        <div class="nearby-item">
+                            <div class="nearby-icon"><i class="fa-solid fa-hospital"></i></div>
+                            <div class="nearby-info">
+                                <h4>City Hospital</h4>
+                                <p>2.5 km away</p>
+                            </div>
+                        </div>
+                        <div class="nearby-item">
+                            <div class="nearby-icon"><i class="fa-solid fa-user-graduate"></i></div>
+                            <div class="nearby-info">
+                                <h4>International School</h4>
+                                <p>1.8 km away</p>
+                            </div>
+                        </div>
+                        <div class="nearby-item">
+                            <div class="nearby-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+                            <div class="nearby-info">
+                                <h4>Shopping Mall</h4>
+                                <p>1.2 km away</p>
+                            </div>
+                        </div>
+                        <div class="nearby-item">
+                            <div class="nearby-icon"><i class="fa-solid fa-train"></i></div>
+                            <div class="nearby-info">
+                                <h4>Metro Station</h4>
+                                <p>0.8 km away</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project 2: Green Valley Residences -->
+        <div class="project-content active" data-project="2">
+            <!-- Project Header -->
+            <div class="project-header">
+                <h2 class="project-title">Godson Green City</h2>
+                <p class="project-location"><i class="fa-solid fa-location-dot"></i>India - Nepal International Highway</p>
+                <div class="quick-stats">
+                    <div class="stat">
+                        <div class="stat-value">7 Acres</div>
+                        <div class="stat-label">Total Area</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value"> 1100-2500 sq ft</div>
+                        <div class="stat-label">Plot Sizes</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">2BHK</div>
+                        <div class="stat-label">Type</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">25 ft </div>
+                        <div class="stat-label">Interlocking Road</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Highlights -->
+            <div class="highlights-section">
+                <h3 style="font-family: var(--font-heading); font-size: 2rem; text-align: center; margin-bottom: 3rem; letter-spacing: 2px;">Key Highlights</h3>
+                <div class="highlights-grid">
+                    <div class="highlight-card">
+                        <div class="highlight-icon"><i class="fa-solid fa-compass"></i></div>
+                        <h4>Strategic Central Location</h4>
+                        <p>Located on NH-24 Nautanwa–Gorakhpur Highway with easy access to City Hospital & urban hubs.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon"><i class="fa-solid fa-bridge"></i></div>
+                        <h4>Connectivity Bridge</h4>
+                        <p>Connected to major roads through a well-built bridge, offering smooth and easy accessibility.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon"><i class="fa-solid fa-building-user"></i></div>
+                        <h4>Urban Expansion & Development</h4>
+                        <p>Part of Nautanwa’s expansion with projects including road widening and infrastructure growth.</p>
+                    </div>
+                       <div class="highlight-card">
+                        <div class="highlight-icon"><i class="fa-solid fa-money-bill-trend-up"></i></div>
+                        <h4>Investment Potential</h4>
+                        <p>Close to Sonauli Indo-Nepal Border, ideal for growth with strong real estate value.</p>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Amenities -->
+            <div class="amenities-section">
+                <h3>Amenities</h3>
+                <div class="amenities-grid">
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-person-swimming"></i></div>
+                        <div class="amenity-name">Swimming Pool</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-dumbbell"></i></div>
+                        <div class="amenity-name">Fitness Center</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-house-user"></i></div>
+                        <div class="amenity-name">Club House</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-car"></i></div>
+                        <div class="amenity-name">Parking</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-table-tennis-paddle-ball"></i></div>
+                        <div class="amenity-name">Game Zone</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-tree"></i></div>
+                        <div class="amenity-name">Garden</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-fingerprint"></i></div>
+                        <div class="amenity-name">24/7 Security</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="amenity-name">Library</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Specifications -->
+            <div class="specs-section">
+                <h3>Specifications & Finishes</h3>
+                <div class="specs-grid">
+                    <div class="spec-category">
+                        <h4> Construction</h4>
+                        <div class="spec-list">
+                            <div class="spec-item">RCC Frame Structure</div>
+                            <div class="spec-item">Brick & Block Masonry</div>
+                            <div class="spec-item">Concrete Grade M30</div>
+                            <div class="spec-item">Reinforced Steel Quality</div>
+                        </div>
+                    </div>
+                    <div class="spec-category">
+                        <h4> Interior Finishes</h4>
+                        <div class="spec-list">
+                            <div class="spec-item">Premium Vitrified Tiles</div>
+                            <div class="spec-item">Designer Wall Paint</div>
+                            <div class="spec-item">Modular Kitchen</div>
+                            <div class="spec-item">Wooden Flooring Option</div>
+                        </div>
+                    </div>
+                    <div class="spec-category">
+                        <h4> Utilities</h4>
+                        <div class="spec-list">
+                            <div class="spec-item">Copper Wiring</div>
+                            <div class="spec-item">Ceramic Sanitary</div>
+                            <div class="spec-item">CPVC Piping</div>
+                            <div class="spec-item">Premium Fittings</div>
+                        </div>
+                    </div>
+                    <div class="spec-category">
+                        <h4> Sustainability</h4>
+                        <div class="spec-list">
+                            <div class="spec-item">Solar Water Heating</div>
+                            <div class="spec-item">Rainwater Harvesting</div>
+                            <div class="spec-item">Energy Efficient Lights</div>
+                            <div class="spec-item">Green Building Practices</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery -->
+                <section class="gallery" id="gallery">
+      <h2 class="section-title">Project Gallery</h2>
+      <p class="section-subtitle">
+        Explore our stunning developments through captivating visuals
+      </p>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <div
+            class="gallery-item-bg"
+            style="
+              background-image: url('./Assets/Images/Properties/property.png');
+            "
+          ></div>
+        </div>
+        <div class="gallery-item">
+          <div
+            class="gallery-item-bg"
+            style="
+              background-image: url('./Assets/Images/Properties/1.png');
+            "
+          ></div>
+        </div>
+        <div class="gallery-item">
+          <div
+            class="gallery-item-bg"
+            style="
+              background-image: url('./Assets/Images/Properties/2.png');
+            "
+          ></div>
+        </div>
+        <div class="gallery-item">
+          <div
+            class="gallery-item-bg"
+            style="
+              background-image: url('./Assets/Images/Properties/p1.jpg');
+            "
+          ></div>
+        </div>
+      </div>
+    </section>
+
+            <!-- Map -->
+            <div class="map-section">
+                <h3>Location & Nearby Places</h3>
+                <div class="map-container">
+                    <div class="map-frame">
+                           <div
+                style="
+                  position: relative;
+                  width: 100%;
+                  padding-bottom: 56.25%;
+                  height: 0;
+                  overflow: hidden;
+                "
+              >
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3557.38347258946!2d81.00953257535731!3d26.86084097667852!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399be2a318ef5c5f%3A0xbb9dc32d8a3a6c16!2sGomti%20Nagar%2C%20Lucknow%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1731650000000"
+                  style="
+                    border: 0;
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                  "
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                >
+                </iframe>
+              </div>
+                    </div>
+                <div class="nearby-places">
+                        <div class="nearby-item">
+                            <div class="nearby-icon"><i class="fa-solid fa-hospital"></i></div>
+                            <div class="nearby-info">
+                                <h4>City Hospital</h4>
+                                <p>2.5 km away</p>
+                            </div>
+                        </div>
+                        <div class="nearby-item">
+                            <div class="nearby-icon"><i class="fa-solid fa-user-graduate"></i></div>
+                            <div class="nearby-info">
+                                <h4>International School</h4>
+                                <p>1.8 km away</p>
+                            </div>
+                        </div>
+                        <div class="nearby-item">
+                            <div class="nearby-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+                            <div class="nearby-info">
+                                <h4>Shopping Mall</h4>
+                                <p>1.2 km away</p>
+                            </div>
+                        </div>
+                        <div class="nearby-item">
+                            <div class="nearby-icon"><i class="fa-solid fa-train"></i></div>
+                            <div class="nearby-info">
+                                <h4>Metro Station</h4>
+                                <p>0.8 km away</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        </div>
+
+        <!-- Project 3: Waterfront Elegance -->
+       <div class="project-content active" data-project="3">
+            <!-- Project Header -->
+            <div class="project-header">
+                <h2 class="project-title">Godson Ratan City</h2>
+                <p class="project-location"><i class="fa-solid fa-location-dot"></i> Nautanwa, Uttar Pradesh</p>
+                <div class="quick-stats">
+                    <div class="stat">
+                        <div class="stat-value">1 Acres</div>
+                        <div class="stat-label">Total Area</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">800-1500 Sq ft</div>
+                        <div class="stat-label">Plot Sizes</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">2BHK</div>
+                        <div class="stat-label">Type</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">20 ft</div>
+                        <div class="stat-label">Interlocking Road</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Highlights -->
+            <div class="highlights-section">
+                <h3 style="font-family: var(--font-heading); font-size: 2rem; text-align: center; margin-bottom: 3rem; letter-spacing: 2px;">Key Highlights</h3>
+                <div class="highlights-grid">
+                    <div class="highlight-card">
+                        <div class="highlight-icon"><i class="fa-solid fa-compass"></i></div>
+                        <h4>Strategic Central Location</h4>
+                        <p>Situated behind Block Hospital, Ratanpur — a well-known local landmark.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon"><i class="fa-solid fa-building"></i></div>
+                        <h4>Developing Area</h4>
+                        <p>Part of the Nautanwa extension zone, ideal for residential or commercial potential.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon"><i class="fa-solid fa-expand"></i></div>
+                        <h4>Ample Space Availability</h4>
+                        <p>Offers maximum open area suitable for varied project requirements.</p>
+                    </div>
+                       <div class="highlight-card">
+                        <div class="highlight-icon"><i class="fa-solid fa-eye"></i></div>
+                        <h4>High Visibility </h4>
+                        <p>Positioned on a busy main road, making it attractive for future development.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Amenities -->
+                        <div class="amenities-section">
+                <h3>Amenities</h3>
+                <div class="amenities-grid">
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-person-swimming"></i></div>
+                        <div class="amenity-name">Swimming Pool</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-dumbbell"></i></div>
+                        <div class="amenity-name">Fitness Center</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-house-user"></i></div>
+                        <div class="amenity-name">Club House</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-car"></i></div>
+                        <div class="amenity-name">Parking</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-table-tennis-paddle-ball"></i></div>
+                        <div class="amenity-name">Game Zone</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-tree"></i></div>
+                        <div class="amenity-name">Garden</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-fingerprint"></i></div>
+                        <div class="amenity-name">24/7 Security</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="amenity-name">Library</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Specifications -->
+            <div class="specs-section">
+                <h3>Specifications & Finishes</h3>
+                <div class="specs-grid">
+                    <div class="spec-category">
+                        <h4> Construction</h4>
+                        <div class="spec-list">
+                            <div class="spec-item">RCC Frame Structure</div>
+                            <div class="spec-item">Brick & Block Masonry</div>
+                            <div class="spec-item">Concrete Grade M30</div>
+                            <div class="spec-item">Reinforced Steel Quality</div>
+                        </div>
+                    </div>
+                    <div class="spec-category">
+                        <h4> Interior Finishes</h4>
+                        <div class="spec-list">
+                            <div class="spec-item">Premium Vitrified Tiles</div>
+                            <div class="spec-item">Designer Wall Paint</div>
+                            <div class="spec-item">Modular Kitchen</div>
+                            <div class="spec-item">Wooden Flooring Option</div>
+                        </div>
+                    </div>
+                    <div class="spec-category">
+                        <h4> Utilities</h4>
+                        <div class="spec-list">
+                            <div class="spec-item">Copper Wiring</div>
+                            <div class="spec-item">Ceramic Sanitary</div>
+                            <div class="spec-item">CPVC Piping</div>
+                            <div class="spec-item">Premium Fittings</div>
+                        </div>
+                    </div>
+                    <div class="spec-category">
+                        <h4> Sustainability</h4>
+                        <div class="spec-list">
+                            <div class="spec-item">Solar Water Heating</div>
+                            <div class="spec-item">Rainwater Harvesting</div>
+                            <div class="spec-item">Energy Efficient Lights</div>
+                            <div class="spec-item">Green Building Practices</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery -->
+                <section class="gallery" id="gallery">
+      <h2 class="section-title">Project Gallery</h2>
+      <p class="section-subtitle">
+        Explore our stunning developments through captivating visuals
+      </p>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <div
+            class="gallery-item-bg"
+            style="
+              background-image: url('./Assets/Images/Properties/property.png');
+            "
+          ></div>
+        </div>
+        <div class="gallery-item">
+          <div
+            class="gallery-item-bg"
+            style="
+              background-image: url('./Assets/Images/Properties/1.png');
+            "
+          ></div>
+        </div>
+        <div class="gallery-item">
+          <div
+            class="gallery-item-bg"
+            style="
+              background-image: url('./Assets/Images/Properties/2.png');
+            "
+          ></div>
+        </div>
+        <div class="gallery-item">
+          <div
+            class="gallery-item-bg"
+            style="
+              background-image: url('./Assets/Images/Properties/p1.jpg');
+            "
+          ></div>
+        </div>
+      </div>
+    </section>
+
+            <!-- Map -->
+            <div class="map-section">
+                <h3>Location & Nearby Places</h3>
+                <div class="map-container">
+                    <div class="map-frame">
+                            <div
+                style="
+                  position: relative;
+                  width: 100%;
+                  padding-bottom: 56.25%;
+                  height: 0;
+                  overflow: hidden;
+                "
+              >
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3557.38347258946!2d81.00953257535731!3d26.86084097667852!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399be2a318ef5c5f%3A0xbb9dc32d8a3a6c16!2sGomti%20Nagar%2C%20Lucknow%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1731650000000"
+                  style="
+                    border: 0;
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                  "
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                >
+                </iframe>
+              </div>
+                    </div>
+                      <div class="nearby-places">
+                        <div class="nearby-item">
+                            <div class="nearby-icon"><i class="fa-solid fa-hospital"></i></div>
+                            <div class="nearby-info">
+                                <h4>City Hospital</h4>
+                                <p>2.5 km away</p>
+                            </div>
+                        </div>
+                        <div class="nearby-item">
+                            <div class="nearby-icon"><i class="fa-solid fa-user-graduate"></i></div>
+                            <div class="nearby-info">
+                                <h4>International School</h4>
+                                <p>1.8 km away</p>
+                            </div>
+                        </div>
+                        <div class="nearby-item">
+                            <div class="nearby-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+                            <div class="nearby-info">
+                                <h4>Shopping Mall</h4>
+                                <p>1.2 km away</p>
+                            </div>
+                        </div>
+                        <div class="nearby-item">
+                            <div class="nearby-icon"><i class="fa-solid fa-train"></i></div>
+                            <div class="nearby-info">
+                                <h4>Metro Station</h4>
+                                <p>0.8 km away</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        </div>
+
+        <!-- Project 4: Urban Bliss -->
+        <div class="project-content active" data-project="4">
+            <!-- Project Header -->
+            <div class="project-header">
+                <h2 class="project-title">Godson Grand City</h2>
+                <p class="project-location"><i class="fa-solid fa-location-dot"></i> Nautanwa, Uttar Pradesh</p>
+                <div class="quick-stats">
+                    <div class="stat">
+                        <div class="stat-value">2.75 Acres</div>
+                        <div class="stat-label">Total Area</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">400-1200 sq ft.</div>
+                        <div class="stat-label">Plot Sizes</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">2BHK</div>
+                        <div class="stat-label">Type</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">20 ft</div>
+                        <div class="stat-label">Interlocking Road</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Highlights -->
+            <div class="highlights-section">
+                <h3 style="font-family: var(--font-heading); font-size: 2rem; text-align: center; margin-bottom: 3rem; letter-spacing: 2px;">Key Highlights</h3>
+                <div class="highlights-grid">
+                    <div class="highlight-card">
+                        <div class="highlight-icon"><i class="fa-solid fa-compass"></i></div>
+                        <h4>Strategic Central Location</h4>
+                        <p>Nestled in the heart of main city with seamless access to all town areas and major highways, enhancing connectivity and business activities.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon"><i class="fa-solid fa-gear"></i></div>
+                        <h4>Robust Infrastructure</h4>
+                        <p>Well-constructed wide roads, stable power supply via installed poles, and an advanced drainage system for clean surroundings.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon"><i class="fa-solid fa-expand"></i></div>
+                        <h4>Ample Space Availability</h4>
+                        <p>Provides maximum open area, making it ideal for diverse project needs and flexible design requirements.</p>
+                    </div>
+                       <div class="highlight-card">
+                        <div class="highlight-icon"><i class="fa-solid fa-money-bill-trend-up"></i></div>
+                        <h4>Investment Potential</h4>
+                        <p>Positioned in a rapidly developing region with high appreciation potential driven by ongoing urban upgrades and growth projects.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Amenities -->
+                <div class="amenities-section">
+                <h3>Amenities</h3>
+                <div class="amenities-grid">
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-person-swimming"></i></div>
+                        <div class="amenity-name">Swimming Pool</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-dumbbell"></i></div>
+                        <div class="amenity-name">Fitness Center</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-house-user"></i></div>
+                        <div class="amenity-name">Club House</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-car"></i></div>
+                        <div class="amenity-name">Parking</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-table-tennis-paddle-ball"></i></div>
+                        <div class="amenity-name">Game Zone</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-tree"></i></div>
+                        <div class="amenity-name">Garden</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-fingerprint"></i></div>
+                        <div class="amenity-name">24/7 Security</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="amenity-name">Library</div>
+                    </div>
+                </div>
+            </div>
+
+                       <!-- Specifications -->
+            <div class="specs-section">
+                <h3>Specifications & Finishes</h3>
+                <div class="specs-grid">
+                    <div class="spec-category">
+                        <h4> Construction</h4>
+                        <div class="spec-list">
+                            <div class="spec-item">RCC Frame Structure</div>
+                            <div class="spec-item">Brick & Block Masonry</div>
+                            <div class="spec-item">Concrete Grade M30</div>
+                            <div class="spec-item">Reinforced Steel Quality</div>
+                        </div>
+                    </div>
+                    <div class="spec-category">
+                        <h4> Interior Finishes</h4>
+                        <div class="spec-list">
+                            <div class="spec-item">Premium Vitrified Tiles</div>
+                            <div class="spec-item">Designer Wall Paint</div>
+                            <div class="spec-item">Modular Kitchen</div>
+                            <div class="spec-item">Wooden Flooring Option</div>
+                        </div>
+                    </div>
+                    <div class="spec-category">
+                        <h4> Utilities</h4>
+                        <div class="spec-list">
+                            <div class="spec-item">Copper Wiring</div>
+                            <div class="spec-item">Ceramic Sanitary</div>
+                            <div class="spec-item">CPVC Piping</div>
+                            <div class="spec-item">Premium Fittings</div>
+                        </div>
+                    </div>
+                    <div class="spec-category">
+                        <h4> Sustainability</h4>
+                        <div class="spec-list">
+                            <div class="spec-item">Solar Water Heating</div>
+                            <div class="spec-item">Rainwater Harvesting</div>
+                            <div class="spec-item">Energy Efficient Lights</div>
+                            <div class="spec-item">Green Building Practices</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery -->
+                <section class="gallery" id="gallery">
+      <h2 class="section-title">Project Gallery</h2>
+      <p class="section-subtitle">
+        Explore our stunning developments through captivating visuals
+      </p>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <div
+            class="gallery-item-bg"
+            style="
+              background-image: url('./Assets/Images/Properties/property.png');
+            "
+          ></div>
+        </div>
+        <div class="gallery-item">
+          <div
+            class="gallery-item-bg"
+            style="
+              background-image: url('./Assets/Images/Properties/1.png');
+            "
+          ></div>
+        </div>
+        <div class="gallery-item">
+          <div
+            class="gallery-item-bg"
+            style="
+              background-image: url('./Assets/Images/Properties/2.png');
+            "
+          ></div>
+        </div>
+        <div class="gallery-item">
+          <div
+            class="gallery-item-bg"
+            style="
+              background-image: url('./Assets/Images/Properties/p1.jpg');
+            "
+          ></div>
+        </div>
+      </div>
+    </section>
+
+            <!-- Map -->
+            <div class="map-section">
+                <h3>Location & Nearby Places</h3>
+                <div class="map-container">
+                    <div class="map-frame">
+                        <!-- <div class="map-placeholder">
+                            <span><i class="fa-solid fa-location-dot"></i> Interactive Map Location</span>
+                        </div> -->
+                              <div
+                style="
+                  position: relative;
+                  width: 100%;
+                  padding-bottom: 56.25%;
+                  height: 0;
+                  overflow: hidden;
+                "
+              >
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3557.38347258946!2d81.00953257535731!3d26.86084097667852!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399be2a318ef5c5f%3A0xbb9dc32d8a3a6c16!2sGomti%20Nagar%2C%20Lucknow%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1731650000000"
+                  style="
+                    border: 0;
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                  "
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                >
+                </iframe>
+              </div>
+                    </div>
+                    <div class="nearby-places">
+                        <div class="nearby-item">
+                            <div class="nearby-icon"><i class="fa-solid fa-hospital"></i></div>
+                            <div class="nearby-info">
+                                <h4>City Hospital</h4>
+                                <p>2.5 km away</p>
+                            </div>
+                        </div>
+                        <div class="nearby-item">
+                            <div class="nearby-icon"><i class="fa-solid fa-user-graduate"></i></div>
+                            <div class="nearby-info">
+                                <h4>International School</h4>
+                                <p>1.8 km away</p>
+                            </div>
+                        </div>
+                        <div class="nearby-item">
+                            <div class="nearby-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+                            <div class="nearby-info">
+                                <h4>Shopping Mall</h4>
+                                <p>1.2 km away</p>
+                            </div>
+                        </div>
+                        <div class="nearby-item">
+                            <div class="nearby-icon"><i class="fa-solid fa-train"></i></div>
+                            <div class="nearby-info">
+                                <h4>Metro Station</h4>
+                                <p>0.8 km away</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+               <!-- Project 5: Urban Bliss -->
+        <div class="project-content active" data-project="5">
+            <!-- Project Header -->
+            <div class="project-header">
+                <h2 class="project-title">Row Houses</h2>
+                <p class="project-location"><i class="fa-solid fa-location-dot"></i> Nautanwa, Uttar Pradesh</p>
+                <div class="quick-stats">
+                    <div class="stat">
+                        <div class="stat-value">959sq ft</div>
+                        <div class="stat-label">Land Area</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">170 Sq ft</div>
+                        <div class="stat-label">Front Elevation</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">2BHK</div>
+                        <div class="stat-label">Type</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">45L Onwards</div>
+                        <div class="stat-label">Price</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Highlights -->
+            <div class="highlights-section">
+                <h3 style="font-family: var(--font-heading); font-size: 2rem; text-align: center; margin-bottom: 3rem; letter-spacing: 2px;">Key Highlights</h3>
+                <div class="highlights-grid">
+                    <div class="highlight-card">
+                        <div class="highlight-icon"><i class="fa-solid fa-compass"></i></div>
+                        <h4>Strategic Central Location</h4>
+                        <p>Nestled in the heart of main city with seamless access to all town areas and major highways, enhancing connectivity and business activities.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon"><i class="fa-solid fa-gear"></i></div>
+                        <h4>Robust Infrastructure</h4>
+                        <p>Well-constructed wide roads, stable power supply via installed poles, and an advanced drainage system for clean surroundings.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon"><i class="fa-solid fa-expand"></i></div>
+                        <h4>Ample Space Availability</h4>
+                        <p>Provides maximum open area, making it ideal for diverse project needs and flexible design requirements.</p>
+                    </div>
+                       <div class="highlight-card">
+                        <div class="highlight-icon"><i class="fa-solid fa-money-bill-trend-up"></i></div>
+                        <h4>Investment Potential</h4>
+                        <p>Positioned in a rapidly developing region with high appreciation potential driven by ongoing urban upgrades and growth projects.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Amenities -->
+                <div class="amenities-section">
+                <h3>Amenities</h3>
+                <div class="amenities-grid">
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-person-swimming"></i></div>
+                        <div class="amenity-name">Swimming Pool</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-dumbbell"></i></div>
+                        <div class="amenity-name">Fitness Center</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-house-user"></i></div>
+                        <div class="amenity-name">Club House</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-car"></i></div>
+                        <div class="amenity-name">Parking</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-table-tennis-paddle-ball"></i></div>
+                        <div class="amenity-name">Game Zone</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-tree"></i></div>
+                        <div class="amenity-name">Garden</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-fingerprint"></i></div>
+                        <div class="amenity-name">24/7 Security</div>
+                    </div>
+                    <div class="amenity-item">
+                        <div class="amenity-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="amenity-name">Library</div>
+                    </div>
+                </div>
+            </div>
+
+                       <!-- Specifications -->
+            <div class="specs-section">
+                <h3>Specifications & Finishes</h3>
+                <div class="specs-grid">
+                    <div class="spec-category">
+                        <h4> Construction</h4>
+                        <div class="spec-list">
+                            <div class="spec-item">RCC Frame Structure</div>
+                            <div class="spec-item">Brick & Block Masonry</div>
+                            <div class="spec-item">Concrete Grade M30</div>
+                            <div class="spec-item">Reinforced Steel Quality</div>
+                        </div>
+                    </div>
+                    <div class="spec-category">
+                        <h4> Interior Finishes</h4>
+                        <div class="spec-list">
+                            <div class="spec-item">Premium Vitrified Tiles</div>
+                            <div class="spec-item">Designer Wall Paint</div>
+                            <div class="spec-item">Modular Kitchen</div>
+                            <div class="spec-item">Wooden Flooring Option</div>
+                        </div>
+                    </div>
+                    <div class="spec-category">
+                        <h4> Utilities</h4>
+                        <div class="spec-list">
+                            <div class="spec-item">Copper Wiring</div>
+                            <div class="spec-item">Ceramic Sanitary</div>
+                            <div class="spec-item">CPVC Piping</div>
+                            <div class="spec-item">Premium Fittings</div>
+                        </div>
+                    </div>
+                    <div class="spec-category">
+                        <h4> Sustainability</h4>
+                        <div class="spec-list">
+                            <div class="spec-item">Solar Water Heating</div>
+                            <div class="spec-item">Rainwater Harvesting</div>
+                            <div class="spec-item">Energy Efficient Lights</div>
+                            <div class="spec-item">Green Building Practices</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery -->
+                <section class="gallery" id="gallery">
+      <h2 class="section-title">Project Gallery</h2>
+      <p class="section-subtitle">
+        Explore our stunning developments through captivating visuals
+      </p>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <div
+            class="gallery-item-bg"
+            style="
+              background-image: url('./Assets/Images/Properties/property.png');
+            "
+          ></div>
+        </div>
+        <div class="gallery-item">
+          <div
+            class="gallery-item-bg"
+            style="
+              background-image: url('./Assets/Images/Properties/1.png');
+            "
+          ></div>
+        </div>
+        <div class="gallery-item">
+          <div
+            class="gallery-item-bg"
+            style="
+              background-image: url('./Assets/Images/Properties/2.png');
+            "
+          ></div>
+        </div>
+        <div class="gallery-item">
+          <div
+            class="gallery-item-bg"
+            style="
+              background-image: url('./Assets/Images/Properties/p1.jpg');
+            "
+          ></div>
+        </div>
+      </div>
+    </section>
+
+            <!-- Map -->
+            <div class="map-section">
+                <h3>Location & Nearby Places</h3>
+                <div class="map-container">
+                    <div class="map-frame">
+                  <div
+                style="
+                  position: relative;
+                  width: 100%;
+                  padding-bottom: 56.25%;
+                  height: 0;
+                  overflow: hidden;
+                "
+              >
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3557.38347258946!2d81.00953257535731!3d26.86084097667852!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399be2a318ef5c5f%3A0xbb9dc32d8a3a6c16!2sGomti%20Nagar%2C%20Lucknow%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1731650000000"
+                  style="
+                    border: 0;
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                  "
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                >
+                </iframe>
+              </div>
+                    </div>
+                    <div class="nearby-places">
+                        <div class="nearby-item">
+                            <div class="nearby-icon"><i class="fa-solid fa-hospital"></i></div>
+                            <div class="nearby-info">
+                                <h4>City Hospital</h4>
+                                <p>2.5 km away</p>
+                            </div>
+                        </div>
+                        <div class="nearby-item">
+                            <div class="nearby-icon"><i class="fa-solid fa-user-graduate"></i></div>
+                            <div class="nearby-info">
+                                <h4>International School</h4>
+                                <p>1.8 km away</p>
+                            </div>
+                        </div>
+                        <div class="nearby-item">
+                            <div class="nearby-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+                            <div class="nearby-info">
+                                <h4>Shopping Mall</h4>
+                                <p>1.2 km away</p>
+                            </div>
+                        </div>
+                        <div class="nearby-item">
+                            <div class="nearby-icon"><i class="fa-solid fa-train"></i></div>
+                            <div class="nearby-info">
+                                <h4>Metro Station</h4>
+                                <p>0.8 km away</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section">
+           <img src="./Assets/Images/Godson-Logo.png" class="footer-logo" />
+          <p>Godson Group of Companies</p>
+          <div class="social-icons">
+            <div class="social-icon">
+              <div class="social-item">
+                <a
+                  href="https://www.facebook.com/people/Godson-Infratech/61573451909652/"
+                  target="_blank"
+                  ><i class="fa-brands fa-facebook-f"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="social-icon">
+              <div class="social-item">
+                <a
+                  href="https://www.instagram.com/godson_infratech/?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw%3D%3D#"
+                  target="_blank"
+                >
+                  <i class="fa-brands fa-instagram"></i
+                ></a>
+              </div>
+            </div>
+            <div class="social-icon">
+              <div class="social-item">
+                <a
+                  href="https://www.youtube.com/@godsoninfratech"
+                  target="_blank"
+                  ><i class="fa-brands fa-youtube"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="aboutus.html">About Us</a>
+          <a href="legal.html">Legal</a>
+          <a href="gallery_page.html">Gallery</a>
+          <a href="contact-page.html">Contact</a>
+        </div>
+        <div class="footer-section">
+          <h3>Our Projects</h3>
+          <a href="residential_projects.html">Residential</a>
+          <a href="commercial_projects.html">Commercial</a>
+        </div>
+        <div class="footer-section">
+          <h3>Contact Info</h3>
+          <p>
+            Godson Infratech Pvt. Ltd. <br />Rapti Nagar, Phase-4,<br />
+            Near Sanvi Hospital, Gorakhpur, <br />Uttar Pradesh - 273013
+          </p>
+          <p>+91 8400823560, +91 9451738796</p>
+          <p>✉️ infratech.godson@gmail.com</p>
+          <p>🕒 Mon-Sat: 10:00 AM - 7:00 PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          &copy; 2025
+          <a href="https://www.manakanalytics.com/" target="_blank"
+            >Manak Analytics & Development.</a
+          >
+          All rights reserved
+        </p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+
+    <script src="residential_projects.js"></script>
+</body>
+</html>

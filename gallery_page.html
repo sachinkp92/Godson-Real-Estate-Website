@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery - Godson Infratech</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@200;300;400;500;600;700&family=Montserrat:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="shortcut icon"
+      href="./Assets/Images/favicon.png"
+      type="image/png"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="gallery_page.css">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Modern Header -->
+    <header id="header">
+      <nav>
+        <a href="index.html"
+          ><img src="./Assets/Images/Horizontal.png" class="logo"
+        /></a>
+        <ul class="nav-links">
+          <li><a href="index.html" >Home</a></li>
+          <li><a href="aboutus.html">About Us</a></li>
+          <li class="dropdown">
+            <a class="dropdown-toggle">
+              Projects <span>▾</span>
+            </a>
+            <div class="dropdown-menu">
+              <a href="residential_projects.html">Residential</a>
+              <a href="commercial_projects.html">Commercial</a>
+            </div>
+          </li>
+          <li><a href="legal.html">Legal</a></li>
+          <li><a href="gallery_page.html" class="active">Gallery</a></li>
+          <li><a href="plot-availability-page.html">Plot Availability</a></li>
+          <li><a href="contact-page.html">Contact</a></li>
+        </ul>
+        <div class="header-right">
+          <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+            ☰
+          </button>
+          <button class="enquire-btn">Enquire Now</button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Mobile Navigation -->
+<div class="mobile-nav" id="mobileNav">
+      <ul>
+        <li>
+          <a href="index.html"  onclick="closeMobileMenu()"
+            >Home</a
+          >
+        </li>
+        <li><a href="aboutus.html" onclick="closeMobileMenu()">About Us</a></li>
+        <li>
+          <button
+            class="mobile-dropdown-toggle"
+            onclick="toggleMobileDropdown(event)"
+          >
+            Projects <span>▾</span>
+          </button>
+          <div class="mobile-dropdown-menu">
+            <a href="residential_projects.html" onclick="closeMobileMenu()">Residential</a>
+            <a href="commercial_projects.html" onclick="closeMobileMenu()">Commercial</a>
+          </div>
+        </li>
+        <li><a href="legal.html" onclick="closeMobileMenu()">Legal</a></li>
+        <li>
+          <a href="gallery_page.html" class="active" onclick="closeMobileMenu()">Gallery</a>
+        </li>
+        <li>
+          <a href="plot-availability-page.html" onclick="closeMobileMenu()"
+            >Plot Availability</a
+          >
+        </li>
+        <li>
+          <a href="contact-page.html" onclick="closeMobileMenu()">Contact</a>
+        </li>
+      </ul>
+    </div>
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div>
+        <h1>Gallery</h1>
+        <p>Explore Our Stunning Projects</p>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+      <!-- Tabs -->
+      <div class="gallery-tabs">
+        <button class="tab-btn active" onclick="switchTab('images')">
+          Images
+        </button>
+        <button class="tab-btn" onclick="switchTab('videos')">Videos</button>
+      </div>
+
+      <!-- Images Gallery -->
+      <div class="gallery-content active" id="images-content">
+        <div class="gallery-grid" id="images-grid">
+          <!-- Images will be loaded here -->
+        </div>
+      </div>
+
+      <!-- Videos Gallery -->
+      <div class="gallery-content" id="videos-content">
+        <div class="gallery-grid" id="videos-grid">
+          <!-- Videos will be loaded here -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section">
+          <img src="./Assets/Images/Godson-Logo.png" class="footer-logo" />
+          <p>Godson Group of Companies</p>
+          <div class="social-icons" >
+            <div class="social-icon">
+              <div class="social-item">
+<a href="https://www.facebook.com/people/Godson-Infratech/61573451909652/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+              </div>
+              
+            </div>
+   
+            <div class="social-icon">
+              <div class="social-item">
+   <a href="https://www.instagram.com/godson_infratech/?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw%3D%3D#" target="_blank">  <i class="fa-brands fa-instagram"></i></a>
+            
+              </div>
+           
+            </div>
+            <div class="social-icon">
+              <div class="social-item">
+          <a href="https://www.youtube.com/@godsoninfratech" target="_blank"><i class="fa-brands fa-youtube"></i></i></a>
+              </div>
+    
+              </div>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+             <a href="aboutus.html">About Us</a>
+               <a href="legal.html">Legal</a>
+          <a href="gallery_page.html">Gallery</a>
+          <a href="contact-page.html">Contact</a>
+        </div>
+        <div class="footer-section">
+          <h3>Our Projects</h3>
+           <a href="residential_projects.html">Residential</a>
+             <a href="commercial_projects.html">Commercial</a>
+        </div>
+        <div class="footer-section">
+          <h3>Contact Info</h3>
+          <p>Godson Infratech Pvt. Ltd. <br/>Rapti Nagar, Phase-4,<br/> Near Sanvi Hospital, Gorakhpur, <br/>Uttar Pradesh - 273013</p>
+          <p>+91 8400823560, +91 9451738796 </p>
+          <p>✉️ infratech.godson@gmail.com</p>
+          <p>🕒 Mon-Sat: 10:00 AM - 7:00 PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          &copy; 2025 <a href="https://www.manakanalytics.com/" target="_blank">Manak Analytics & Development.</a> All rights reserved
+        </p>
+      </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" onclick="closeLightbox()">×</button>
+      <button class="lightbox-prev" onclick="navigateLightbox(-1)">‹</button>
+      <button class="lightbox-next" onclick="navigateLightbox(1)">›</button>
+      <div class="lightbox-counter" id="lightbox-counter">1 / 12</div>
+      <div class="lightbox-content" id="lightbox-content"></div>
+      <div class="lightbox-caption" id="lightbox-caption">
+        <h3>Project Title</h3>
+        <p>Description</p>
+      </div>
+    </div>
+    <script src="script.js"></script>
+    <script src="gallery_page.js"></script>
+  </body>
+</html>

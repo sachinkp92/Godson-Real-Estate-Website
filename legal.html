@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Legal - Godson Infratech</title>
+      <link
+      rel="shortcut icon"
+      href="./Assets/Images/favicon.png"
+      type="image/png"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&family=Montserrat:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="legal.css">
+    <link rel="stylesheet" href="style.css" />
+
+  </head>
+  <body>
+     <!-- Modern Header -->
+    <header id="header">
+      <nav>
+        <a href="index.html"
+          ><img src="./Assets/Images/Horizontal.png" class="logo"
+        /></a>
+        <ul class="nav-links">
+          <li><a href="index.html" >Home</a></li>
+          <li><a href="aboutus.html">About Us</a></li>
+          <li class="dropdown">
+            <a class="dropdown-toggle">
+              Projects <span>▾</span>
+            </a>
+            <div class="dropdown-menu">
+              <a href="residential_projects.html">Residential</a>
+              <a href="commercial_projects.html">Commercial</a>
+            </div>
+          </li>
+          <li><a href="legal.html" class="active">Legal</a></li>
+          <li><a href="gallery_page.html">Gallery</a></li>
+          <li><a href="plot-availability-page.html">Plot Availability</a></li>
+          <li><a href="contact-page.html">Contact</a></li>
+        </ul>
+        <div class="header-right">
+          <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+            ☰
+          </button>
+          <button class="enquire-btn">Enquire Now</button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav" id="mobileNav">
+      <ul>
+        <li>
+          <a href="index.html"  onclick="closeMobileMenu()"
+            >Home</a
+          >
+        </li>
+        <li><a href="aboutus.html" onclick="closeMobileMenu()">About Us</a></li>
+        <li>
+          <button
+            class="mobile-dropdown-toggle"
+            onclick="toggleMobileDropdown(event)"
+          >
+            Projects <span>▾</span>
+          </button>
+          <div class="mobile-dropdown-menu">
+            <a href="residential_projects.html" onclick="closeMobileMenu()">Residential</a>
+            <a href="commercial_projects.html" onclick="closeMobileMenu()">Commercial</a>
+          </div>
+        </li>
+        <li><a href="legal.html" class="active" onclick="closeMobileMenu()">Legal</a></li>
+        <li>
+          <a href="gallery_page.html" onclick="closeMobileMenu()">Gallery</a>
+        </li>
+        <li>
+          <a href="plot-availability-page.html" onclick="closeMobileMenu()"
+            >Plot Availability</a
+          >
+        </li>
+        <li>
+          <a href="contact-page.html" onclick="closeMobileMenu()">Contact</a>
+        </li>
+      </ul>
+    </div>
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div>
+        <h1>Legal Information</h1>
+        <p>Transparency, Trust & Compliance</p>
+      </div>
+    </section>
+
+   <!-- Documents Section -->
+       <section class="documents container">
+      <h2 class="section-title">Legal Documents</h2>
+      <p class="section-subtitle">
+        Access important legal documents, policies, and compliance information
+      </p>
+
+      <div class="documents-grid">
+        <div class="document-card">
+          <div class="document-preview">
+            <!-- <div class="document-icon">📄</div> -->
+          </div>
+          <div class="document-info">
+            <h3>Certificate of Incorporation</h3>
+            <div class="document-type">OFFICIAL DOCUMENT</div>
+            <p class="document-description">
+              Certificate of Incorporation issued by the Ministry of Corporate Affairs, Government of India
+            </p>
+            <div class="document-actions">
+              <button class="preview-btn" onclick="openPreview('rera')">
+                Preview
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="document-card">
+          <div class="document-preview">
+            <!-- <div class="document-icon">🏅</div> -->
+          </div>
+          <div class="document-info">
+            <h3>Certificate of Incorporation</h3>
+            <div class="document-type">OFFICIAL CERTIFICATION</div>
+            <p class="document-description">
+              Certificate of Incorporation issued by the Ministry of Corporate Affairs, Government of India
+            </p>
+            <div class="document-actions">
+              <button class="preview-btn" onclick="openPreview('iso')">
+                Preview
+              </button>
+            </div>
+          </div>
+      </div>
+              <div class="document-card">
+          <div class="document-preview">
+            <!-- <div class="document-icon">🏅</div> -->
+          </div>
+          <div class="document-info">
+            <h3>Certificate of Incorporation</h3>
+            <div class="document-type">OFFICIAL CERTIFICATION</div>
+            <p class="document-description">
+              Certificate of Incorporation issued by the Ministry of Corporate Affairs, Government of India
+            </p>
+            <div class="document-actions">
+              <button class="preview-btn" onclick="openPreview('iso')">
+                Preview
+              </button>
+            </div>
+          </div>
+      </div>
+    </section>
+    <!-- Privacy Policy -->
+    <!-- <section class="legal-content">
+        <div class="legal-section" id="privacy-policy">
+            <h2>Privacy Policy</h2>
+            <p>At Premium Estates, we are committed to protecting your privacy and ensuring the security of your personal information.</p>
+
+            <h3>Information We Collect</h3>
+            <p>We collect information that you provide directly to us, including:</p>
+            <ul>
+                <li>Personal identification information (name, email, phone, address)</li>
+                <li>Financial information for property transactions</li>
+                <li>Property preferences and requirements</li>
+                <li>Communication records</li>
+            </ul>
+
+            <div class="highlight-box">
+                <p><strong>Data Security:</strong> We implement industry-standard security measures to protect your personal information from unauthorized access.</p>
+            </div>
+
+            <p class="last-updated">Last Updated: January 15, 2025</p>
+        </div>
+    </section> -->
+
+    <!-- Terms of Use -->
+    <!-- <section class="legal-content">
+        <div class="legal-section" id="terms-of-use">
+            <h2>Terms of Use</h2>
+            <p>By accessing and using our website and services, you agree to comply with and be bound by these terms and conditions.</p>
+
+            <h3>Use of Website</h3>
+            <p>You agree to use our website only for lawful purposes:</p>
+            <ul>
+                <li>You will not violate any applicable laws or regulations</li>
+                <li>You will not attempt unauthorized access to our systems</li>
+                <li>You will not transmit any malicious code</li>
+                <li>You will respect intellectual property rights</li>
+            </ul>
+
+            <div class="highlight-box">
+                <p><strong>Important:</strong> Property availability, pricing, and specifications should be verified directly with our sales team before making any decisions.</p>
+            </div>
+
+            <p class="last-updated">Last Updated: January 15, 2025</p>
+        </div>
+    </section> -->
+
+    <!-- Disclaimer -->
+    <section class="legal-content container">
+      <div class="legal-section" id="disclaimer">
+        <h2>Disclaimer</h2>
+        <p>
+          This disclaimer governs your use of Godson Infratech website and
+          services.
+        </p>
+
+        <h3>General Disclaimer</h3>
+        <p>
+          The information provided on this website is for general informational
+          purposes only. While we endeavor to keep information accurate, we make
+          no warranties about completeness or accuracy.
+        </p>
+
+        <h3>Property Information Disclaimer</h3>
+        <ul>
+          <li>
+            <strong>Illustrations:</strong> All renderings are artist's
+            impressions and may differ from actual construction
+          </li>
+          <li>
+            <strong>Specifications:</strong> Project specifications are
+            indicative and subject to change
+          </li>
+          <li>
+            <strong>Pricing:</strong> All prices are approximate and subject to
+            change
+          </li>
+        </ul>
+        <p class="last-updated">Last Updated: November, 2025</p>
+      </div>
+    </section>
+
+   <!-- Footer -->
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section">
+          <img src="./Assets/Images/Godson-Logo.png" class="footer-logo" />
+          <p>Godson Group of Companies</p>
+          <div class="social-icons" >
+            <div class="social-icon">
+              <div class="social-item">
+<a href="https://www.facebook.com/people/Godson-Infratech/61573451909652/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+              </div>
+              
+            </div>
+   
+            <div class="social-icon">
+              <div class="social-item">
+   <a href="https://www.instagram.com/godson_infratech/?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw%3D%3D#" target="_blank">  <i class="fa-brands fa-instagram"></i></a>
+            
+              </div>
+           
+            </div>
+            <div class="social-icon">
+              <div class="social-item">
+          <a href="https://www.youtube.com/@godsoninfratech" target="_blank"><i class="fa-brands fa-youtube"></i></i></a>
+              </div>
+    
+              </div>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+             <a href="aboutus.html">About Us</a>
+               <a href="legal.html">Legal</a>
+          <a href="gallery_page.html">Gallery</a>
+          <a href="contact-page.html">Contact</a>
+        </div>
+        <div class="footer-section">
+          <h3>Our Projects</h3>
+           <a href="residential_projects.html">Residential</a>
+             <a href="commercial_projects.html">Commercial</a>
+        </div>
+        <div class="footer-section">
+          <h3>Contact Info</h3>
+          <p>Godson Infratech Pvt. Ltd. <br/>Rapti Nagar, Phase-4,<br/> Near Sanvi Hospital, Gorakhpur, <br/>Uttar Pradesh - 273013</p>
+          <p>+91 8400823560, +91 9451738796 </p>
+          <p>✉️ infratech.godson@gmail.com</p>
+          <p>🕒 Mon-Sat: 10:00 AM - 7:00 PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          &copy; 2025 <a href="https://www.manakanalytics.com/" target="_blank">Manak Analytics & Development.</a> All rights reserved
+        </p>
+      </div>
+    </footer>
+
+ 
+    <!-- Document Preview Modal -->
+    <div class="modal" id="previewModal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3 id="modalTitle">Document Preview</h3>
+          <button class="modal-close" onclick="closeModal()">×</button>
+        </div>
+        <div class="modal-body" id="modalBody">
+          <!-- Content will be loaded here -->
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="legal.js"></script>
+  </body>
+</html>

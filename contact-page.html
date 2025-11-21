@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us - Godson Infratech</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@200;300;400;500;600;700&family=Montserrat:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="shortcut icon"
+      href="./Assets/Images/favicon.png"
+      type="image/png"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="contact_page.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Modern Header -->
+    <header id="header">
+      <nav>
+        <a href="index.html"
+          ><img src="./Assets/Images/Horizontal.png" class="logo"
+        /></a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="aboutus.html">About Us</a></li>
+          <li class="dropdown">
+            <a class="dropdown-toggle"> Projects <span>▾</span> </a>
+            <div class="dropdown-menu">
+              <a href="residential_projects.html">Residential</a>
+              <a href="commercial_projects.html">Commercial</a>
+            </div>
+          </li>
+          <li><a href="legal.html">Legal</a></li>
+          <li><a href="gallery_page.html">Gallery</a></li>
+          <li><a href="plot-availability-page.html">Plot Availability</a></li>
+          <li><a href="contact-page.html" class="active">Contact</a></li>
+        </ul>
+        <div class="header-right">
+          <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+            ☰
+          </button>
+          <button class="enquire-btn">Enquire Now</button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav" id="mobileNav">
+      <ul>
+        <li>
+          <a href="index.html" onclick="closeMobileMenu()">Home</a>
+        </li>
+        <li><a href="aboutus.html" onclick="closeMobileMenu()">About Us</a></li>
+        <li>
+          <button
+            class="mobile-dropdown-toggle"
+            onclick="toggleMobileDropdown(event)"
+          >
+            Projects <span>▾</span>
+          </button>
+          <div class="mobile-dropdown-menu">
+            <a href="residential_projects.html" onclick="closeMobileMenu()"
+              >Residential</a
+            >
+            <a href="commercial_projects.html" onclick="closeMobileMenu()"
+              >Commercial</a
+            >
+          </div>
+        </li>
+        <li><a href="legal.html" onclick="closeMobileMenu()">Legal</a></li>
+        <li>
+          <a href="gallery_page.html" onclick="closeMobileMenu()">Gallery</a>
+        </li>
+        <li>
+          <a href="plot-availability-page.html" onclick="closeMobileMenu()"
+            >Plot Availability</a
+          >
+        </li>
+        <li>
+          <a href="contact-page.html" class="active" onclick="closeMobileMenu()"
+            >Contact</a
+          >
+        </li>
+      </ul>
+    </div>
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div>
+        <h1>Contact Us</h1>
+        <p>We're Here to Help You Find Your Dream Home</p>
+      </div>
+    </section>
+
+    <!-- Contact Information -->
+    <section class="contact-info container">
+      <h2 class="section-title">Contact Information</h2>
+      <p class="section-subtitle">
+        Reach out to us through any of these channels
+      </p>
+
+      <div class="contact-info-grid">
+        <div class="info-card">
+          <div class="info-icon"><i class="fa-solid fa-building"></i></div>
+          <h3>Head Office</h3>
+          <p>
+            Godson Infratech Private Limited, Near Bank of Baroda, Nautanwa
+            Bazar, Nautanwa, Maharajganj - 273164
+          </p>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon"><i class="fa-solid fa-people-roof"></i></div>
+          <h3>Corporate Office</h3>
+          <p>
+            1st Floor, Savitiri Complex, Sports College Road, Near Sanvi
+            Hospital Gorakhpur, Uttar Pradesh 273004
+          </p>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+          <h3>Email Address</h3>
+          <p>
+            <a href="mailto:infratech.godson@gmail.com"
+              >infratech.godson@gmail.com</a
+            >
+          </p>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+          <h3>Phone Numbers</h3>
+          <p>
+            <a href="tel:+918400823560">+91-8400823560 <br /></a> (Head Office)
+          </p>
+          <p>
+            <a href="tel:+919451738796">+91-9451738796</a> (Corporate Office)
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-form contact-bg">
+      <!-- <div class="business-hours">
+            <h3>Business Hours</h3>
+            <div class="hours-list">
+                <div class="hour-item">
+                    <span class="hour-day">Monday - Saturday</span>
+                    <span class="hour-time">10:00 A.M. to 7:00 P.M.</span>
+                </div>
+                <div class="hour-item">
+                    <span class="hour-day">Sunday</span>
+                    <span class="hour-time">Closed</span>
+                </div>
+            </div>
+        </div> -->
+      <div class="container">
+        <h2 class="section-title">Send Us A Message</h2>
+        <p class="section-subtitle">
+          Fill out the form below and we'll get back to you shortly
+        </p>
+
+        <div class="contact-form-section">
+          <div>
+            <img src="./Assets/Images/contact-img.png" />
+          </div>
+
+          <form id="contactForm">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="firstName">Name *</label>
+                <input type="text" id="firstName" name="firstName" required />
+              </div>
+
+              <div class="form-group">
+                <label for="lastName">Last Name *</label>
+                <input type="text" id="lastName" name="lastName" required />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" required />
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="number" id="phone" name="phone" required />
+              </div>
+
+              <div class="form-group full-width">
+                <label for="subject">Subject *</label>
+                <select id="subject" name="subject" required>
+                  <option value="">Select a subject</option>
+                  <option value="property-inquiry">Property Inquiry</option>
+                  <option value="site-visit">Schedule Site Visit</option>
+                  <option value="investment">Investment Opportunity</option>
+                  <option value="general">General Query</option>
+                  <option value="complaint">Complaint</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group full-width">
+                <label for="message">Message *</label>
+                <textarea id="message" name="message" required></textarea>
+              </div>
+            </div>
+
+            <button type="submit" class="submit-btn">Send Message</button>
+
+            <div class="success-message" id="successMessage">
+              ✓ Thank you! Your message has been sent successfully. We'll get
+              back to you soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Media -->
+    <section class="social-section container">
+      <h2 class="section-title">Follow Us</h2>
+      <p class="section-subtitle">Stay connected with us on social media</p>
+
+      <div class="social-links">
+        <a
+          href="https://www.facebook.com/GodsonInfratech"
+          class="social-link facebook"
+          aria-label="Facebook"
+        >
+          <span><i class="fa-brands fa-facebook-f"></i></span>
+        </a>
+        <a
+          href="https://www.instagram.com/godson_infratech/?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw%3D%3D#"
+          class="social-link instagram"
+          aria-label="Instagram"
+        >
+          <span><i class="fa-brands fa-instagram"></i></span>
+        </a>
+        <a
+          href="https://www.youtube.com/@godsoninfratech"
+          class="social-link youtube"
+          aria-label="YouTube"
+        >
+          <span><i class="fa-brands fa-youtube"></i></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Map -->
+    <!-- <section class="map-section">
+        <h2 class="section-title">Locate Us On Map</h2>
+        <p class="section-subtitle">Visit our corporate office at Raptinagar Phase-4</p>
+        
+        <div class="map-container">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3559.892795583784!2d83.3731!3d26.7606!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399142d8d5e9b5cf%3A0x1234567890abcdef!2sRaptinagar%20Phase%204%2C%20Gorakhpur%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1234567890"
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </section> -->
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section">
+          <img src="./Assets/Images/Godson-Logo.png" class="footer-logo" />
+          <p>Godson Group of Companies</p>
+          <div class="social-icons">
+            <div class="social-icon">
+              <div class="social-item">
+                <a
+                  href="https://www.facebook.com/people/Godson-Infratech/61573451909652/"
+                  target="_blank"
+                  ><i class="fa-brands fa-facebook-f"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="social-icon">
+              <div class="social-item">
+                <a
+                  href="https://www.instagram.com/godson_infratech/?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw%3D%3D#"
+                  target="_blank"
+                >
+                  <i class="fa-brands fa-instagram"></i
+                ></a>
+              </div>
+            </div>
+            <div class="social-icon">
+              <div class="social-item">
+                <a
+                  href="https://www.youtube.com/@godsoninfratech"
+                  target="_blank"
+                  ><i class="fa-brands fa-youtube"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="aboutus.html">About Us</a>
+          <a href="legal.html">Legal</a>
+          <a href="gallery_page.html">Gallery</a>
+          <a href="contact-page.html">Contact</a>
+        </div>
+        <div class="footer-section">
+          <h3>Our Projects</h3>
+          <a href="#">Residential</a>
+          <a href="#">Commercial</a>
+        </div>
+        <div class="footer-section">
+          <h3>Contact Info</h3>
+          <p>
+            Godson Infratech Pvt. Ltd. <br />Rapti Nagar, Phase-4,<br />
+            Near Sanvi Hospital, Gorakhpur, <br />Uttar Pradesh - 273013
+          </p>
+          <p>+91 8400823560, +91 9451738796</p>
+          <p>✉️ infratech.godson@gmail.com</p>
+          <p>🕒 Mon-Sat: 10:00 AM - 7:00 PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          &copy; 2025
+          <a href="https://www.manakanalytics.com/" target="_blank"
+            >Manak Analytics & Development.</a
+          >
+          All rights reserved
+        </p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="contact-page.js"></script>
+  </body>
+</html>

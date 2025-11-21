@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plot Availability - Godson Infratech</title>
+    <link
+      rel="shortcut icon"
+      href="./Assets/Images/favicon.png"
+      type="image/png"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@200;300;400;500;600;700&family=Montserrat:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+      integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="plot-availability.css" />
+  </head>
+  <body>
+    <!-- Modern Header -->
+    <header id="header">
+      <nav>
+        <a href="index.html"
+          ><img src="./Assets/Images/Horizontal.png" class="logo"
+        /></a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="aboutus.html">About Us</a></li>
+          <li class="dropdown">
+            <a class="dropdown-toggle"> Projects <span>▾</span> </a>
+            <div class="dropdown-menu">
+              <a href="residential_projects.html">Residential</a>
+              <a href="commercial_projects.html">Commercial</a>
+            </div>
+          </li>
+          <li><a href="legal.html">Legal</a></li>
+          <li><a href="gallery_page.html">Gallery</a></li>
+          <li>
+            <a href="plot-availability-page.html" class="active"
+              >Plot Availability</a
+            >
+          </li>
+          <li><a href="contact-page.html">Contact</a></li>
+        </ul>
+        <div class="header-right">
+          <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+            ☰
+          </button>
+          <button class="enquire-btn">Enquire Now</button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav" id="mobileNav">
+      <ul>
+        <li>
+          <a href="index.html" onclick="closeMobileMenu()">Home</a>
+        </li>
+        <li><a href="aboutus.html" onclick="closeMobileMenu()">About Us</a></li>
+        <li>
+          <button
+            class="mobile-dropdown-toggle"
+            onclick="toggleMobileDropdown(event)"
+          >
+            Projects <span>▾</span>
+          </button>
+          <div class="mobile-dropdown-menu">
+            <a href="residential_projects.html" onclick="closeMobileMenu()"
+              >Residential</a
+            >
+            <a href="commercial_projects.html" onclick="closeMobileMenu()"
+              >Commercial</a
+            >
+          </div>
+        </li>
+        <li><a href="legal.html" onclick="closeMobileMenu()">Legal</a></li>
+        <li>
+          <a href="gallery_page.html" onclick="closeMobileMenu()">Gallery</a>
+        </li>
+        <li>
+          <a
+            href="plot-availability-page.html"
+            class="active"
+            onclick="closeMobileMenu()"
+            >Plot Availability</a
+          >
+        </li>
+        <li>
+          <a href="contact-page.html" onclick="closeMobileMenu()">Contact</a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div>
+        <h1>Plot Availability</h1>
+        <p>Find Your Perfect Plot Today</p>
+      </div>
+    </section>
+
+    <!-- Plots Section -->
+    <section class="plots" id="plots">
+      <div class="container">
+        <h2 class="section-title">Available Plots</h2>
+        <p class="section-subtitle">
+          Interactive plot map with real-time availability status
+        </p>
+
+        <div class="plot-filters">
+          <div class="filter-group">
+            <label>Select Project</label>
+            <select id="projectFilter">
+              <option value="">Select Project</option>
+              <option value="Godson Grand City">Godson Grand City</option>
+              <option value="Godson Ratan City">Godson Ratan City</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label>Select Phase</label>
+            <select id="phaseFilter" disabled>
+              <option value="">Select Phase</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label>Select Status</label>
+            <select id="statusFilter" disabled>
+              <option value="">All Status</option>
+              <option value="vacant">Vacant</option>
+              <option value="hold">Hold</option>
+              <option value="booked">Booked</option>
+              <option value="registered">Registered</option>
+            </select>
+          </div>
+          <div class="filter-actions">
+            <button class="reset-btn">Clear All</button>
+            <button class="get-details-btn" id="getDetailsBtn" disabled>
+              Get Details
+            </button>
+          </div>
+        </div>
+
+        <div class="plot-legend">
+          <span class="legend-title">Plot Status:</span>
+          <div class="legend-item">
+            <span class="legend-color vacant"></span>
+            <span>Vacant</span>
+          </div>
+          <div class="legend-item">
+            <span class="legend-color hold"></span>
+            <span>Hold</span>
+          </div>
+          <div class="legend-item">
+            <span class="legend-color booked"></span>
+            <span>Booked</span>
+          </div>
+          <div class="legend-item">
+            <span class="legend-color registered"></span>
+            <span>Registered</span>
+          </div>
+        </div>
+
+        <div class="plot-grid-container">
+          <!-- Empty State -->
+          <div class="empty-state active" id="emptyState">
+            <div class="empty-icon">🏘️</div>
+            <h3>No Data Selected</h3>
+            <p>
+              Please select a project and phase from the filters above, then
+              click "Get Details" to view available plots.
+            </p>
+          </div>
+
+          <!-- Plot Grid -->
+          <div class="plot-grid" id="plotGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tooltip -->
+    <div class="plot-tooltip" id="plotTooltip">
+      <div class="tooltip-header" id="tooltipHeader">Plot Details</div>
+      <div class="tooltip-info">
+        <div class="tooltip-row">
+          <span class="tooltip-label">Project Name:</span>
+          <span class="tooltip-value" id="tooltipProject">-</span>
+        </div>
+        <div class="tooltip-row">
+          <span class="tooltip-label">Phase:</span>
+          <span class="tooltip-value" id="tooltipPhase">-</span>
+        </div>
+        <div class="tooltip-row">
+          <span class="tooltip-label">Plot Number:</span>
+          <span class="tooltip-value" id="tooltipPlotNumber">-</span>
+        </div>
+        <div class="tooltip-row">
+          <span class="tooltip-label">Area:</span>
+          <span class="tooltip-value" id="tooltipArea">-</span>
+        </div>
+        <div class="tooltip-row">
+          <span class="tooltip-label">Status:</span>
+          <span class="tooltip-value" id="tooltipStatus">-</span>
+        </div>
+        <div class="tooltip-row">
+          <span class="tooltip-label">Facing:</span>
+          <span class="tooltip-value" id="tooltipFacing">-</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section">
+          <img src="./Assets/Images/Godson-Logo.png" class="footer-logo" />
+          <p>Godson Group of Companies</p>
+          <div class="social-icons">
+            <div class="social-icon">
+              <div class="social-item">
+                <a
+                  href="https://www.facebook.com/people/Godson-Infratech/61573451909652/"
+                  target="_blank"
+                  ><i class="fa-brands fa-facebook-f"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="social-icon">
+              <div class="social-item">
+                <a
+                  href="https://www.instagram.com/godson_infratech/?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw%3D%3D#"
+                  target="_blank"
+                >
+                  <i class="fa-brands fa-instagram"></i
+                ></a>
+              </div>
+            </div>
+            <div class="social-icon">
+              <div class="social-item">
+                <a
+                  href="https://www.youtube.com/@godsoninfratech"
+                  target="_blank"
+                  ><i class="fa-brands fa-youtube"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="aboutus.html">About Us</a>
+          <a href="legal.html">Legal</a>
+          <a href="gallery_page.html">Gallery</a>
+          <a href="contact-page.html">Contact</a>
+        </div>
+        <div class="footer-section">
+          <h3>Our Projects</h3>
+          <a href="residential_projects.html">Residential</a>
+          <a href="commercial_projects.html">Commercial</a>
+        </div>
+        <div class="footer-section">
+          <h3>Contact Info</h3>
+          <p>
+            Godson Infratech Pvt. Ltd. <br />Rapti Nagar, Phase-4,<br />
+            Near Sanvi Hospital, Gorakhpur, <br />Uttar Pradesh - 273013
+          </p>
+          <p>+91 8400823560, +91 9451738796</p>
+          <p>✉️ infratech.godson@gmail.com</p>
+          <p>🕒 Mon-Sat: 10:00 AM - 7:00 PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          &copy; 2025
+          <a href="https://www.manakanalytics.com/" target="_blank"
+            >Manak Analytics & Development.</a
+          >
+          All rights reserved
+        </p>
+      </div>
+    </footer>
+    <script src="plot-availability.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
